@@ -1,0 +1,5 @@
+Nombre del equipo: PC06
+Dominio o grupo de trabajo: WORKGROUP
+Dirección IP: 192.168.3.201
+Versión del SO: Windows 11 Pro
+RAM instalada: 16 GB
